@@ -1,0 +1,13 @@
+/artifacts/
+/.uv-cache/
+/.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+.DS_Store

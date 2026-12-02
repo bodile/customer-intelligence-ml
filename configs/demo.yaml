@@ -1,0 +1,21 @@
+seed: 712903
+start_month: '2018-01-01'
+months: 78
+delay_buffer_days: 30
+lead_day: 8
+profiles:
+  demo: {leads_per_month: 100, bootstrap_draws: 160}
+  ci: {leads_per_month: 28, bootstrap_draws: 20}
+folds:
+  lead: {train: [1, 28], calibration: [29, 38], validation: [42, 52], test: [57, 72]}
+  churn: {train: [5, 27], calibration: [29, 38], validation: [43, 52], test: [57, 72]}
+  value: {train: [7, 9], calibration: [24, 28], validation: [43, 46], test: [61, 64]}
+capacity_rates: [0.10, 0.20, 0.30]
+validation_selection:
+  lead_positive_hurdle: 0.32
+  churn_positive_hurdle: 0.12
+  value_margin_hurdle: 220.0
+policy:
+  lead: {effect: [0.015, 0.045, 0.08], margin: [95.0, 155.0, 230.0], contact_cost: [3.0, 5.0, 8.0]}
+  churn: {effect: [0.08, 0.20, 0.35], margin: [120.0, 215.0, 360.0], contact_cost: [3.0, 6.0, 10.0]}
+latest_scoring_months: 3
